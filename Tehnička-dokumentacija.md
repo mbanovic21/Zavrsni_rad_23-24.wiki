@@ -130,10 +130,10 @@
 
 # 6. Dizajn softverskog sustava 
 ## Višeslojna arhitektura
-[![Slojevi arhitekture](https://github.com/foivz/rpp23-project-mkovac21-kkulier21-mbanovic21-vdimoti21/blob/master-docs/Documentation/Slojevi_Aplikacije.png)](https://github.com/foivz/rpp23-project-mkovac21-kkulier21-mbanovic21-vdimoti21/blob/master-docs/Documentation/Slojevi_Aplikacije.png)
+[![Slojevi arhitekture](https://github.com/mbanovic21/Zavrsni_rad_23-24/blob/master-docs/Documentation/Viseslojna_arhitektura.png)](https://github.com/mbanovic21/Zavrsni_rad_23-24/blob/master-docs/Documentation/Viseslojna_arhitektura.png)
 
 <p align="center">
-<strong>Slika x:</strong> Slojevi arhitekture
+<strong>Slika 1:</strong> Slojevi arhitekture
 </p>
 
 [![ERA model](https://github.com/foivz/rpp23-project-mkovac21-kkulier21-mbanovic21-vdimoti21/blob/master-docs/Documentation/ERA_Model.png)](https://github.com/foivz/rpp23-project-mkovac21-kkulier21-mbanovic21-vdimoti21/blob/master-docs/Documentation/ERA_Model.png)
