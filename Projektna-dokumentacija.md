@@ -8,9 +8,9 @@ Osnovna zamisao ovog projekta je stvoriti multifunkcionalni sustav koji će inte
 
 # 2. Osobni podaci
 
-Ime i prezime | E-mail adresa (FOI) | JMBAG | Github korisničko ime 
-------------  | ------------------- | ----- | --------------------- 
-Matej Banović | mbanovic21@student.foi.hr | 0016154542 | mbanovic21
+Ime i prezime | E-mail adresa (FOI) | JMBAG | Github korisničko ime | Broj telefona
+------------  | ------------------- | ----- | --------------------- | -------------
+Matej Banović | mbanovic21@student.foi.hr | 0016154542 | mbanovic21 | +385 99 236 1810
 
 # 3. Plan projekta
 ## 3.1. Metodološki pristup
