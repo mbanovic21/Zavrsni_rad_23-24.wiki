@@ -130,7 +130,7 @@ Skice će biti implementirane kasnije!
 
 <p align="center">
   <a href="https://github.com/mbanovic21/Zavrsni_rad_23-24/blob/master-docs/Documentation/Viseslojna_arhitektura.png">
-    <img width="600" src="https://github.com/mbanovic21/Zavrsni_rad_23-24/blob/master-docs/Documentation/Viseslojna_arhitektura.png" alt="Slojevi arhitekture">
+    <img src="https://github.com/mbanovic21/Zavrsni_rad_23-24/blob/master-docs/Documentation/Viseslojna_arhitektura.png" alt="Slojevi arhitekture">
   </a>
 </p>
 
@@ -169,7 +169,11 @@ Ovaj pristup omogućuje jasno odvajanje odgovornosti između slojeva, olakšava 
 
 ## 6.2. ERA model
 
-[![ERA model](https://github.com/foivz/rpp23-project-mkovac21-kkulier21-mbanovic21-vdimoti21/blob/master-docs/Documentation/ERA_Model.png)](https://github.com/foivz/rpp23-project-mkovac21-kkulier21-mbanovic21-vdimoti21/blob/master-docs/Documentation/ERA_Model.png)
+<p align="center">
+  <a href="https://github.com/mbanovic21/Zavrsni_rad_23-24/blob/master-docs/Documentation/ERA_Model.png">
+    <img src="https://github.com/mbanovic21/Zavrsni_rad_23-24/blob/master-docs/Documentation/ERA_Model.png" alt="ERA model">
+  </a>
+</p>
 
 <p align="center">
 <strong>Slika 2:</strong> ERA model
