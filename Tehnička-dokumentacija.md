@@ -179,17 +179,19 @@ Ovaj pristup omogućuje jasno odvajanje odgovornosti između slojeva, olakšava 
 <strong>Slika 2:</strong> ERA model
 </p>
 
-Sustav za praćenje rada dječjeg vrtića obuhvaća niz entiteta i veza koji omogućuju sveobuhvatno upravljanje različitim aspektima vrtićkog okruženja. Svaka vrtićka godina (PreschoolYear) predstavlja osnovnu jedinicu vremena i organizacije, a povezana je s entitetima Child_PreschoolYear, Group_PreschoolYear i User_PreschoolYear. Entitet Child_PreschoolYear stvara vezu između svakog djeteta (Child) i određene vrtićke godine, dok entitet Group_PreschoolYear omogućuje grupiranje djece u skupine, povezane s konkretnom vrtićkom godinom.
+Sustav za praćenje rada dječjeg vrtića temelji se na pažljivo strukturiranom modelu entiteta i veza, pružajući sveobuhvatan okvir za učinkovito upravljanje svim relevantnim aspektima vrtićkog okruženja. Ključna komponenta sistema je _vrtićka godina_ (_PreschoolYear_), koja predstavlja osnovnu jedinicu vremena i organizacije. Ova godina je povezana s entitetima _Child_PreschoolYear_, _Group_PreschoolYear_ i _User_PreschoolYear_, pružajući strukturu koja omogućuje praćenje djece, grupa i korisnika u specifičnom vremenskom razdoblju.
 
-Sustav također uključuje korisnike (User), koji su povezani s različitim vrtićkim godinama putem entiteta User_PreschoolYear. Svaki korisnik ima određenu ulogu (Role) koja ga identificira i dodjeljuje mu određene ovlasti u sustavu.
+Entitet _Child_PreschoolYear_ djeluje kao spona između svakog _djeteta_ (_Child_) i određene vrtićke godine, omogućujući precizno praćenje prisustva djece tijekom različitih godina vrtića. S druge strane, _Group_PreschoolYear_ omogućuje organizaciju djece u skupine, čime se olakšava bolje upravljanje odnosima unutar vrtića. _User_PreschoolYear_ povezuje _korisnike_ (_User_) s vrtićkim godinama, dodjeljujući im specifične uloge u skladu s njihovim odgovornostima i zadacima unutar sustava.
 
-Evidencija prisutnosti (Attendance) bilježi prisutnost korisnika, uključujući i djecu i zaposlenike vrtića. Roditelji (Parent) su povezani s djecom, omogućujući praćenje odnosa između roditelja i djeteta. Bilješke (Note) omogućuju praćenje napretka i ponašanja djece, pružajući osoblju vrtića alat za detaljan uvid u individualne potrebe i postignuća svakog djeteta.
+Sustav dodatno obuhvaća aspekte _evidencije prisutnosti_ putem entiteta _Attendance_, koji bilježi informacije o prisutnosti kako za djecu tako i za zaposlenike vrtića. Ovaj entitet pridonosi cjelovitom pregledu prisutnosti, ključnom elementu u sigurnom i organiziranom radu vrtića.
 
-Sustav također obuhvaća organizaciju vremena putem entiteta Day i tjednog rasporeda (WeeklySchedule). Dnevne aktivnosti (DailyActivity) čine središnji dio pedagoškog plana, a njihova povezanost s danima i resursima omogućuje precizno planiranje i praćenje svakodnevnih aktivnosti unutar vrtića.
+_Roditelji_ (_Parent_) su integrirani u sustav putem veze s djecom, omogućujući transparentno praćenje odnosa između roditelja i djece unutar vrtića. _Bilješke_ (_Note_) čine bitan alat za praćenje napretka i ponašanja djece, pružajući osoblju vrtića duboki uvid u individualne potrebe svakog djeteta.
 
-Uz to, veze između entiteta Resurs i Resurs_DailyActivity omogućuju sustavno praćenje i upravljanje opremom i resursima unutar vrtića. Ova funkcionalnost omogućuje administraciji vrtića efikasno vođenje inventara i osiguravanje dostupnosti potrebnih resursa za obrazovne i rekreativne svrhe.
+Organizacija vremena i aktivnosti postignuta je kroz entitete _Day_ i _WeeklySchedule_. _Dnevne aktivnosti_ (_DailyActivity_) čine srž pedagoškog plana, a njihova povezanost s danima i resursima omogućuje precizno planiranje i praćenje svakodnevnih događanja u vrtiću.
 
-Kroz grafički prikaz statističkih podataka, sustav pruža korisnicima, posebice administratorima, vizualno privlačan način prezentacije ključnih informacija. Grafički prikazi omogućuju jednostavnu interpretaciju statističkih podataka, identifikaciju trendova i informirano donošenje odluka u cilju poboljšanja rada dječjeg vrtića.
+Sustav također obuhvaća funkcionalnost praćenja opreme i resursa putem entiteta _Resurs_ i _Resurs_DailyActivity_. Ovaj aspekt pridonosi transparentnosti i učinkovitosti u upravljanju opremom, knjigama, igračkama i drugim ključnim resursima vrtića.
+
+Grafički prikazi statističkih podataka predstavljaju vizualno privlačan način prezentacije ključnih informacija, omogućujući administratorima lakše interpretiranje statističkih podataka, identifikaciju trendova i donošenje informiranih odluka za daljnje unapređenje rada dječjeg vrtića. Sve navedene komponente čine ovaj sustav sveobuhvatnim rješenjem za kvalitetno vođenje vrtića i pružanje najbolje skrbi za djecu.
 
 ## 6.3. Razrada funkcionalnosti
 
