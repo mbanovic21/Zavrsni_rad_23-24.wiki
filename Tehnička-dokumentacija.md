@@ -164,9 +164,9 @@ Prikazana višeslojna arhitektura je tipičan primjer arhitekture zasnovane na s
    - Sloj koji sadrži entitete ili modele podataka. Svaki entitet predstavlja objekt koji se koristi za prijenos podataka između Business Logic Layer-a i Data Access Layer-a. Ovaj sloj često uključuje POCO (Plain Old CLR Objects) klase koje predstavljaju entitete u bazi podataka.
 
 Odnos referenciranja između slojeva:
-- **Presentation Layer referencira:** _**Business Logic Layer**_ i _**Entity Layer**_.
-- **Business Logic Layer referencira:**_** Data Access Layer**_ i _**Entity Layer**_.
-- **Data Access Layer referencira:** _**Entity Layer**_.
+- **Presentation Layer referencira:** _Business Logic Layer_ i _Entity Layer_.
+- **Business Logic Layer referencira:** _Data Access Layer_ i _Entity Layer_.
+- **Data Access Layer referencira:** _Entity Layer_.
 
 Ovaj pristup omogućuje jasno odvajanje odgovornosti između slojeva, olakšava održavanje, testiranje i omogućuje fleksibilnost prilikom mijenjanja baze podataka ili tehnologija u određenim slojevima.
 
