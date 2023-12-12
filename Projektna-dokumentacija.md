@@ -211,13 +211,13 @@ Odgajateljice su svakodnevni korisnici softverskog rješenja, čija je glavna od
 
 **Aspekti problemske domene:** <br>
 _**Zakonski i korporativni propisi:**_
-Softversko rješenje za vrtić mora poštovati važeće zakonske propise, s naglaskom na zaštiti privatnosti podataka djece i zaposlenika. Ključna je potreba za usklađenošću s Općom uredbom o zaštiti podataka (GDPR), što zahtijeva implementaciju posebnih sigurnosnih i transparentnosti mjera u rukovanju osjetljivim informacijama. <br>
+Softversko rješenje za vrtić mora poštovati važeće zakonske propise, s naglaskom na zaštiti privatnosti podataka djece i zaposlenika. Ključna je potreba za usklađenošću s Općom uredbom o zaštiti podataka (GDPR), što zahtijeva implementaciju posebnih sigurnosnih i transparentnosti mjera u rukovanju osjetljivim informacijama. <br> <br>
 _**Sigurnosna kritičnost aplikacije:**_
 Budući da softver sadrži osjetljive informacije o djeci, njegova sigurnosna razina mora zadovoljiti visoke standarde kako bi spriječila neovlaštene pristupe podacima. Ova sigurnosna kritičnost postaje posebno važna s obzirom na povjerljivost medicinskih podataka i drugih informacija o djeci.
 
 **Aspekti samog rješenja:** <br>
 _**Hardverska ograničenja:**_
-Softver treba biti optimiziran i prilagođen tako da ne postavlja prevelike zahtjeve na hardverske resurse. Ovo je važno kako bi se osiguralo široku dostupnost i funkcionalnost softvera, posebno uzimajući u obzir da bi se softver mogao koristiti na različitim uređajima s različitim hardverskim specifikacijama. <br>
+Softver treba biti optimiziran i prilagođen tako da ne postavlja prevelike zahtjeve na hardverske resurse. Ovo je važno kako bi se osiguralo široku dostupnost i funkcionalnost softvera, posebno uzimajući u obzir da bi se softver mogao koristiti na različitim uređajima s različitim hardverskim specifikacijama. <br> <br>
 _**Sigurnosne politike:**_
 Implementacija strojnih i programskih sigurnosnih politika ključna je prilikom pristupa osobnim podacima. Ovo uključuje snažno upravljanje identitetom i pristupom, osiguravajući da samo ovlaštene osobe imaju pristup određenim informacijama. Sustav treba podržavati autentifikaciju, autorizaciju i praćenje aktivnosti kako bi spriječio i otkrio moguće sigurnosne prijetnje.
 
