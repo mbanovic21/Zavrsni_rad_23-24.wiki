@@ -209,13 +209,13 @@ Odgajateljice su svakodnevni korisnici softverskog rješenja, čija je glavna od
 
 ### 5.2.4. Ograničenja
 
-**#### 5.2.4.1. Aspekti problemske domene:** <br>
+** #### 5.2.4.1. Aspekti problemske domene:** <br>
 _**Zakonski i korporativni propisi:**_
 Softversko rješenje za vrtić mora poštovati važeće zakonske propise, s naglaskom na zaštiti privatnosti podataka djece i zaposlenika. Ključna je potreba za usklađenošću s Općom uredbom o zaštiti podataka (GDPR), što zahtijeva implementaciju posebnih sigurnosnih i transparentnosti mjera u rukovanju osjetljivim informacijama. <br> <br>
 _**Sigurnosna kritičnost aplikacije:**_
 Budući da softver sadrži osjetljive informacije o djeci, njegova sigurnosna razina mora zadovoljiti visoke standarde kako bi spriječila neovlaštene pristupe podacima. Ova sigurnosna kritičnost postaje posebno važna s obzirom na povjerljivost medicinskih podataka i drugih informacija o djeci.
 
-**#### 5.2.4.2. Aspekti samog rješenja:** <br>
+** #### 5.2.4.2. Aspekti samog rješenja:** <br>
 _**Hardverska ograničenja:**_
 Softver treba biti optimiziran i prilagođen tako da ne postavlja prevelike zahtjeve na hardverske resurse. Ovo je važno kako bi se osiguralo široku dostupnost i funkcionalnost softvera, posebno uzimajući u obzir da bi se softver mogao koristiti na različitim uređajima s različitim hardverskim specifikacijama. <br> <br>
 _**Sigurnosne politike:**_
