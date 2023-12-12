@@ -130,7 +130,9 @@
 
 # 6. Dizajn softverskog sustava 
 ## Višeslojna arhitektura
+<p align="center">
 [![Slojevi arhitekture](https://github.com/mbanovic21/Zavrsni_rad_23-24/blob/master-docs/Documentation/Viseslojna_arhitektura.png)](https://github.com/mbanovic21/Zavrsni_rad_23-24/blob/master-docs/Documentation/Viseslojna_arhitektura.png)
+</p>
 
 <p align="center">
 <strong>Slika 1:</strong> Slojevi arhitekture
