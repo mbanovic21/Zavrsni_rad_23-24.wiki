@@ -126,7 +126,7 @@
 Skice će biti implementirane kasnije!
 
 # 6. Dizajn softverskog sustava 
-## Višeslojna arhitektura
+## 6.1. Višeslojna arhitektura
 
 <p align="center">
   <a href="https://github.com/mbanovic21/Zavrsni_rad_23-24/blob/master-docs/Documentation/Viseslojna_arhitektura.png">
@@ -166,6 +166,8 @@ Odnos referenciranja između slojeva:
 - **Data Access Layer referencira:** _Entity Layer_.
 
 Ovaj pristup omogućuje jasno odvajanje odgovornosti između slojeva, olakšava održavanje, testiranje i omogućuje fleksibilnost prilikom mijenjanja baze podataka ili tehnologija u određenim slojevima.
+
+## 6.2. ERA model
 
 [![ERA model](https://github.com/foivz/rpp23-project-mkovac21-kkulier21-mbanovic21-vdimoti21/blob/master-docs/Documentation/ERA_Model.png)](https://github.com/foivz/rpp23-project-mkovac21-kkulier21-mbanovic21-vdimoti21/blob/master-docs/Documentation/ERA_Model.png)
 
