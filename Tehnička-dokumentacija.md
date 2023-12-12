@@ -187,7 +187,7 @@ Evidencija prisutnosti (Attendance) bilježi prisutnost korisnika, uključujući
 
 Sustav također obuhvaća organizaciju vremena putem entiteta Day i tjednog rasporeda (WeeklySchedule). Dnevne aktivnosti (DailyActivity) čine središnji dio pedagoškog plana, a njihova povezanost s danima i resursima omogućuje precizno planiranje i praćenje svakodnevnih aktivnosti unutar vrtića.
 
-Uz to, veze između entiteta Resurs i Resurs_DailyActivity omogućuju sustavnom praćenju i upravljanju opremom i resursima unutar vrtića. Ova funkcionalnost omogućuje administraciji vrtića efikasno vođenje inventara i osiguravanje dostupnosti potrebnih resursa za obrazovne i rekreativne svrhe.
+Uz to, veze između entiteta Resurs i Resurs_DailyActivity omogućuju sustavno praćenje i upravljanje opremom i resursima unutar vrtića. Ova funkcionalnost omogućuje administraciji vrtića efikasno vođenje inventara i osiguravanje dostupnosti potrebnih resursa za obrazovne i rekreativne svrhe.
 
 Kroz grafički prikaz statističkih podataka, sustav pruža korisnicima, posebice administratorima, vizualno privlačan način prezentacije ključnih informacija. Grafički prikazi omogućuju jednostavnu interpretaciju statističkih podataka, identifikaciju trendova i informirano donošenje odluka u cilju poboljšanja rada dječjeg vrtića.
 
