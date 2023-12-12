@@ -175,6 +175,10 @@ Ovaj pristup omogućuje jasno odvajanje odgovornosti između slojeva, olakšava 
 <strong>Slika 2:</strong> ERA model
 </p>
 
+## 6.3. Razrada funkcionalnosti
+
+Bit će implementirano kasnije.
+
 # 7. Podaci o testiranju
 
 Bit će implementirano kasnije.
