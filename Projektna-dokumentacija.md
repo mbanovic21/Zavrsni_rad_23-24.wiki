@@ -4,7 +4,7 @@
 
 Glavne funkcionalnosti obuhvaćaju registraciju i prijavu zaposlenika, upis djece, administraciju korisnika (zaposlenika i djece), kreiranje rasporeda aktivnosti, evidentiranje prisutnosti, komunikaciju s roditeljima putem e-pošte, vrednovanje djece, generiranje izvještaja, upravljanje vrtićkom godinom, upravljanje opremom i resursima te vizualizaciju statističkih podataka. 
 
-Osnovna zamisao ovog projekta je stvoriti multifunkcionalni sustav koji će integrirati sve ključne aspekte upravljanja vrtićem. Primjenom najnovijih tehnoloških dostignuća, uključujući C# programski jezik, Visual Studio, Windows Forms i ADO.NET, projekt će rezultirati razvojem intuitivnog i korisnički prihvatljivog softverskog sučelja koji će olakšati upravljanje i povećati efikasnost svakodnevnih operacija u vrtićima.
+Osnovna zamisao ovog projekta je stvoriti multifunkcionalni sustav koji će integrirati sve ključne aspekte upravljanja vrtićem. Primjenom najnovijih tehnoloških dostignuća, uključujući C# programski jezik, Visual Studio, Windows Presentation Foundation (WPF) i ADO.NET, projekt će rezultirati razvojem intuitivnog i korisnički prihvatljivog softverskog sučelja koji će olakšati upravljanje i povećati efikasnost svakodnevnih operacija u vrtićima.
 
 # 2. Osobni podaci
 
