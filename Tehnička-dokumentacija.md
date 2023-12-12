@@ -149,17 +149,17 @@ Prikazana višeslojna arhitektura je tipičan primjer arhitekture zasnovane na s
    - Sloj zadužen za korisničko sučelje (UI). Koristi Windows Presentation Foundation (WPF) za izgradnju korisničkog sučelja. Ovdje se nalazi kôd za ponašanje korisničkog sučelja, odnosno "code-behind". Ovaj sloj komunicira s Business Logic Layer-om kako bi dohvatio i prikazao podatke korisnicima ovisno o njihovim upitima i potrebama.
 
 2. **Business Logic Layer:**
-   - _**Class library (.NET Framework)**_
+   - _**Vs Project: Class library (.NET Framework)**_
    - _**Content: WPF + code behind**_
    - Sloj poslovne logike aplikacije. Sadrži kôd koji upravlja poslovnim pravilima, obradom podataka i logikom aplikacije. Komunicira s Presentation Layer-om kako bi prenio informacije o poslovnoj logici i dohvatio podatke iz Data Access Layer-a. Također, ovaj sloj koristi Entity Layer za rad s entitetima podataka.
 
 3. **Data Access Layer:**
-   - _**Class library (.NET Framework)**_
+   - _**Vs Project: Class library (.NET Framework)**_
    - _**Content: DbContext(EF) + Repositories**_
    - Sloj zadužen za pristup podacima i komunikaciju s bazom podataka. Koristi Entity Framework (EF) kao ORM (Object-Relational Mapping) alat za rad s bazom podataka. Sadrži DbContext koji predstavlja vezu s bazom podataka, te repositories (repozitorije) koji pružaju sloj apstrakcije za rad s entitetima.
 
 4. **Entity Layer:**
-   - _**Class library (.NET Framework)_
+   - _**Vs Project: Class library (.NET Framework)_**
    - _**Content: Entity classes**_
    - Sloj koji sadrži entitete ili modele podataka. Svaki entitet predstavlja objekt koji se koristi za prijenos podataka između Business Logic Layer-a i Data Access Layer-a. Ovaj sloj često uključuje POCO (Plain Old CLR Objects) klase koje predstavljaju entitete u bazi podataka.
 
