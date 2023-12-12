@@ -15,7 +15,7 @@ Matej Banović | mbanovic21@student.foi.hr | 0016154542 | mbanovic21 | +385 99 2
 # 3. Plan projekta
 ## 3.1. Metodološki pristup
 
-U razvoju softverskog rješenja za dječji vrtić, odabrao sam inkrementalni pristup. Ovaj metodološki pristup karakterizira postupno dodavanje novih funkcionalnosti kroz seriju manjih, upravljivih koraka, što mi omogućuje visoku razinu fleksibilnosti i prilagodljivosti tijekom cijelog procesa razvoja. Svaki inkrement u razvoju fokusira se na implementaciju određenog skupa funkcionalnosti, omogućujući mi da kontinuirano testiram i evaluiram napredak softvera.
+U razvoju softverskog rješenja za dječji vrtić, odabrao sam _**inkrementalni pristup**_. Ovaj metodološki pristup karakterizira postupno dodavanje novih funkcionalnosti kroz seriju manjih, upravljivih koraka, što mi omogućuje visoku razinu fleksibilnosti i prilagodljivosti tijekom cijelog procesa razvoja. Svaki inkrement u razvoju fokusira se na implementaciju određenog skupa funkcionalnosti, omogućujući mi da kontinuirano testiram i evaluiram napredak softvera.
 
 Ova metoda pruža nekoliko ključnih prednosti. Prvo, olakšava mi prilagodbu promjenama u zahtjevima korisnika ili tržišnim uvjetima, što je posebno važno u dinamičnom okruženju kao što je upravljanje dječjim vrtićem. Drugo, omogućuje ranije isporuke radnih verzija softvera, što znači da korisnici mogu početi koristiti osnovne funkcionalnosti softvera dok se daljnji razvoj odvija. To također olakšava prikupljanje povratnih informacija od krajnjih korisnika, što može biti ključno za usmjeravanje daljnjeg razvoja.
 
@@ -34,41 +34,41 @@ personalizirano i sigurno korisničko iskustvo.
 
 **Ključne funkcionalnosti:**
 Projekt razvoja softvera za praćenje rada dječjeg vrtića uključuje niz ključnih funkcionalnosti koje su dizajnirane da poboljšaju i olakšaju svakodnevno upravljanje vrtićem. Ove funkcionalnosti omogućuju sigurniji i učinkovitiji rad, kao i poboljšanu komunikaciju između vrtića i roditelja.
-- Prijavljivanje i registriranje zaposlenika <br>
+- _**Prijavljivanje i registriranje zaposlenika**_ <br>
 Ova funkcionalnost osigurava da se svi zaposlenici mogu sigurno prijaviti i registrirati u sustavu. Koristi se set pristupnih podataka dodijeljenih prilikom zapošljavanja, a administratori imaju poseban proces za prvu prijavu, što garantira dodatnu razinu sigurnosti.
 
-- Upisivanje djece <br>
+- _**Upisivanje djece**_ <br>
 Efikasan digitalni proces upisa omogućuje jednostavno i sigurno upisivanje djece u vrtić. Sustav automatski dodjeljuje jedinstveni identifikacijski broj svakom djetetu i pohranjuje sve relevantne informacije.
 
-- Administriranje zaposlenika i djece <br>
+- _**Administriranje zaposlenika i djece**_ <br>
 Pruža administratorima potpunu kontrolu nad korisničkim računima zaposlenika i djece, uključujući mogućnost stvaranja, uređivanja, i brisanja računa, kao i definiranje prava pristupa.
 
-- Kreiranje i pregled rasporeda <br>
+- _**Kreiranje i pregled rasporeda**_ <br>
 Ovaj modul omogućava administratorima i zaposlenicima planiranje i pregled rasporeda rada. Uključuje alate za izradu specifičnih radnih smjena i termina, kao i funkcionalnost za automatsko generiranje rasporeda.
 
-- Evidencija dolazaka djece <br>
+- _**Evidencija dolazaka djece**_ <br>
 Ova funkcionalnost omogućava precizno praćenje prisutnosti djece, što je ključno za sigurnost i pouzdanost njihove prisutnosti u vrtiću.
 
-- Komunikacija s roditeljima <br>
+- _**Komunikacija s roditeljima**_ <br>
 Sustav omogućuje automatsko kreiranje i slanje obavijesti roditeljima, što uključuje važne informacije o događanjima, napretku djece, i drugim relevantnim temama.
 
 Sve ove funkcionalnosti zajedno čine robustan i sveobuhvatan sustav koji ne samo da unaprjeđuje upravljanje vrtićem, već i povećava zadovoljstvo roditelja i osoblja kroz poboljšanu transparentnost i efikasnost operacija.
 
 **Prednosti softverskog rješenja:** <br>
 Projekt razvoja softvera za praćenje rada dječjeg vrtića nudi brojne prednosti koje će značajno poboljšati efikasnost, sigurnost i kvalitetu usluga unutar vrtića. Ove prednosti su ključne za modernizaciju i optimizaciju svakodnevnih operacija vrtića, te uključuju:
-- Povećana efikasnost operacija: <br>
+- _**Povećana efikasnost operacija:**_ <br>
 Implementacijom ovog softvera, procesi unutar vrtića postaju digitalizirani i automatizirani, što smanjuje potrebu za ručnim i papirološkim radom. To omogućuje osoblju da se više usredotoči na pedagoški rad i interakciju s djecom, umjesto na administrativne zadatke.
 
-- Visoka razina sigurnosti podataka:<br>
+- _**Visoka razina sigurnosti podataka:**_ <br>
 Softver je dizajniran s naglaskom na sigurnost podataka, štiteći tako osjetljive informacije o djeci, roditeljima i zaposlenicima. Ovo uključuje sigurno pohranjivanje podataka, šifriranje komunikacije i stroge protokole pristupa.
 
-- Transparentnost i bolja komunikacija: <br>
+- _**Transparentnost i bolja komunikacija:**_ <br>
 Sustav omogućuje jasnu i otvorenu komunikaciju između vrtića i roditelja. Automatizirane obavijesti i izvještaji o napretku i aktivnostima djece osiguravaju da su roditelji redovito informirani i uključeni u odgojno-obrazovni proces.
 
-- Prilagodljivost individualnim potrebama: <br>
+- _**Prilagodljivost individualnim potrebama:**_ <br>
 Razumijem da svaki vrtić ima svoje jedinstvene potrebe i izazove. Stoga je moj softver dizajniran s mogućnošću prilagodbe funkcionalnosti i sučelja kako bi se najbolje odgovorilo na specifične zahtjeve i preferencije svakog vrtića.
 
-- Podrška i održavanje: <br>
+- _**Podrška i održavanje:**_ <br>
 Pružam kontinuiranu tehničku podršku i održavanje softvera kako bi se osiguralo njegovo nesmetano funkcioniranje. Redoviti update-i i nadogradnje osiguravaju da se softver stalno razvija i prilagođava promjenjivim zahtjevima i tehnološkim trendovima.
 
 
@@ -84,7 +84,6 @@ Pružam kontinuiranu tehničku podršku i održavanje softvera kako bi se osigur
 **Završna napomena**
 Predan sam pružanju visokokvalitetnog softverskog rješenja koje će unaprijediti svakodnevno funkcioniranje Vašeg dječjeg vrtića. Izražavam spremnost za daljnje razgovore i prilagodbe projekta sukladno Vašim specifičnim potrebama.
 
-
 ***
 
 **Kontakt informacije**:
@@ -93,7 +92,7 @@ Matej Banović, voditelj
 
 mbanovic21@student.foi.hr
 
-+385992361810
++385 99 236 1810
 
 # 4. Izvješća o provedbi
 
