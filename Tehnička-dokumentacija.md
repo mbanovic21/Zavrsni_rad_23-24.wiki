@@ -130,8 +130,11 @@
 
 # 6. Dizajn softverskog sustava 
 ## Višeslojna arhitektura
+
 <p align="center">
-[![Slojevi arhitekture](https://github.com/mbanovic21/Zavrsni_rad_23-24/blob/master-docs/Documentation/Viseslojna_arhitektura.png)](https://github.com/mbanovic21/Zavrsni_rad_23-24/blob/master-docs/Documentation/Viseslojna_arhitektura.png)
+  <a href="https://github.com/mbanovic21/Zavrsni_rad_23-24/blob/master-docs/Documentation/Viseslojna_arhitektura.png">
+    <img width="600" src="https://github.com/mbanovic21/Zavrsni_rad_23-24/blob/master-docs/Documentation/Viseslojna_arhitektura.png" alt="Slojevi arhitekture">
+  </a>
 </p>
 
 <p align="center">
