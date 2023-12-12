@@ -179,6 +179,18 @@ Ovaj pristup omogućuje jasno odvajanje odgovornosti između slojeva, olakšava 
 <strong>Slika 2:</strong> ERA model
 </p>
 
+Sustav za praćenje rada dječjeg vrtića obuhvaća niz entiteta i veza koji omogućuju sveobuhvatno upravljanje različitim aspektima vrtićkog okruženja. Svaka vrtićka godina (PreschoolYear) predstavlja osnovnu jedinicu vremena i organizacije, a povezana je s entitetima Child_PreschoolYear, Group_PreschoolYear i User_PreschoolYear. Entitet Child_PreschoolYear stvara vezu između svakog djeteta (Child) i određene vrtićke godine, dok entitet Group_PreschoolYear omogućuje grupiranje djece u skupine, povezane s konkretnom vrtićkom godinom.
+
+Sustav također uključuje korisnike (User), koji su povezani s različitim vrtićkim godinama putem entiteta User_PreschoolYear. Svaki korisnik ima određenu ulogu (Role) koja ga identificira i dodjeljuje mu određene ovlasti u sustavu.
+
+Evidencija prisutnosti (Attendance) bilježi prisutnost korisnika, uključujući i djecu i zaposlenike vrtića. Roditelji (Parent) su povezani s djecom, omogućujući praćenje odnosa između roditelja i djeteta. Bilješke (Note) omogućuju praćenje napretka i ponašanja djece, pružajući osoblju vrtića alat za detaljan uvid u individualne potrebe i postignuća svakog djeteta.
+
+Sustav također obuhvaća organizaciju vremena putem entiteta Day i tjednog rasporeda (WeeklySchedule). Dnevne aktivnosti (DailyActivity) čine središnji dio pedagoškog plana, a njihova povezanost s danima i resursima omogućuje precizno planiranje i praćenje svakodnevnih aktivnosti unutar vrtića.
+
+Uz to, veze između entiteta Resurs i Resurs_DailyActivity omogućuju sustavnom praćenju i upravljanju opremom i resursima unutar vrtića. Ova funkcionalnost omogućuje administraciji vrtića efikasno vođenje inventara i osiguravanje dostupnosti potrebnih resursa za obrazovne i rekreativne svrhe.
+
+Kroz grafički prikaz statističkih podataka, sustav pruža korisnicima, posebice administratorima, vizualno privlačan način prezentacije ključnih informacija. Grafički prikazi omogućuju jednostavnu interpretaciju statističkih podataka, identifikaciju trendova i informirano donošenje odluka u cilju poboljšanja rada dječjeg vrtića.
+
 ## 6.3. Razrada funkcionalnosti
 
 Bit će implementirano kasnije.
