@@ -141,6 +141,35 @@
 <strong>Slika 1:</strong> Slojevi arhitekture
 </p>
 
+Prikazana višeslojna arhitektura je tipičan primjer arhitekture zasnovane na slojevima u aplikacijama razvijenim u okviru .NET Framework-a. Ova arhitektura ima četiri glavna sloja, svaki s određenim odgovornostima:
+
+1. **Presentation Layer:**
+   - _**Vs Project: Windows Presentation Foundation (WPF)**_
+   - _**Content: WPF + code behind**_
+   - Sloj zadužen za korisničko sučelje (UI). Koristi Windows Presentation Foundation (WPF) za izgradnju korisničkog sučelja. Ovdje se nalazi kôd za ponašanje korisničkog sučelja, odnosno "code-behind". Ovaj sloj komunicira s Business Logic Layer-om kako bi dohvatio i prikazao podatke korisnicima ovisno o njihovim upitima i potrebama.
+
+2. **Business Logic Layer:**
+   - _**Class library (.NET Framework)**_
+   - _**Content: WPF + code behind**_
+   - Sloj poslovne logike aplikacije. Sadrži kôd koji upravlja poslovnim pravilima, obradom podataka i logikom aplikacije. Komunicira s Presentation Layer-om kako bi prenio informacije o poslovnoj logici i dohvatio podatke iz Data Access Layer-a. Također, ovaj sloj koristi Entity Layer za rad s entitetima podataka.
+
+3. **Data Access Layer:**
+   - _**Class library (.NET Framework)**_
+   - _**Content: DbContext(EF) + Repositories**_
+   - Sloj zadužen za pristup podacima i komunikaciju s bazom podataka. Koristi Entity Framework (EF) kao ORM (Object-Relational Mapping) alat za rad s bazom podataka. Sadrži DbContext koji predstavlja vezu s bazom podataka, te repositories (repozitorije) koji pružaju sloj apstrakcije za rad s entitetima.
+
+4. **Entity Layer:**
+   - _**Class library (.NET Framework)_
+   - _**Content: Entity classes**_
+   - Sloj koji sadrži entitete ili modele podataka. Svaki entitet predstavlja objekt koji se koristi za prijenos podataka između Business Logic Layer-a i Data Access Layer-a. Ovaj sloj često uključuje POCO (Plain Old CLR Objects) klase koje predstavljaju entitete u bazi podataka.
+
+Odnos referenciranja između slojeva:
+- **Presentation Layer referencira:** _**Business Logic Layer**_ i _**Entity Layer**_.
+- **Business Logic Layer referencira:**_** Data Access Layer**_ i _**Entity Layer**_.
+- **Data Access Layer referencira:** _**Entity Layer**_.
+
+Ovaj pristup omogućuje jasno odvajanje odgovornosti između slojeva, olakšava održavanje, testiranje i omogućuje fleksibilnost prilikom mijenjanja baze podataka ili tehnologija u određenim slojevima.
+
 [![ERA model](https://github.com/foivz/rpp23-project-mkovac21-kkulier21-mbanovic21-vdimoti21/blob/master-docs/Documentation/ERA_Model.png)](https://github.com/foivz/rpp23-project-mkovac21-kkulier21-mbanovic21-vdimoti21/blob/master-docs/Documentation/ERA_Model.png)
 
 <p align="center">
