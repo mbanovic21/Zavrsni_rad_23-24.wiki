@@ -25,7 +25,7 @@ Tijekom razvoja, redovito ću provoditi sastanke s timom kako bismo pregledali n
 
 **Naziv projekta: Preschool Managment Software**
 
-**Izvođač projekta:<br>** Matej Banović
+**Izvođač projekta:** Matej Banović
 
 **Opis:** 
 Ovaj projekt predstavlja razvoj inovativnog softverskog rješenja namijenjenog za učinkovito upravljanje i praćenje svih ključnih 
