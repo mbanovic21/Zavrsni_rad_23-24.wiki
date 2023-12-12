@@ -29,7 +29,7 @@ Tijekom razvoja, redovito ću provoditi sastanke s timom kako bismo pregledali n
 
 **Opis:** 
 Ovaj projekt predstavlja razvoj inovativnog softverskog rješenja namijenjenog za učinkovito upravljanje i praćenje svih ključnih 
-aspekata rada dječjeg vrtića. Naš pristup integrira najnovije tehnološke trendove s potrebama dječjeg vrtića, pružajući
+aspekata rada dječjeg vrtića. Ovaj pristup integrira najnovije tehnološke trendove s potrebama dječjeg vrtića, pružajući
 personalizirano i sigurno korisničko iskustvo.
 
 **Ključne funkcionalnosti:**
@@ -54,8 +54,8 @@ Sustav omogućuje automatsko kreiranje i slanje obavijesti roditeljima, što ukl
 
 Sve ove funkcionalnosti zajedno čine robustan i sveobuhvatan sustav koji ne samo da unaprjeđuje upravljanje vrtićem, već i povećava zadovoljstvo roditelja i osoblja kroz poboljšanu transparentnost i efikasnost operacija.
 
-**Prednosti našeg rješenja:** <br>
-Naš projekt razvoja softvera za praćenje rada dječjeg vrtića nudi brojne prednosti koje će značajno poboljšati efikasnost, sigurnost i kvalitetu usluga unutar vrtića. Ove prednosti su ključne za modernizaciju i optimizaciju svakodnevnih operacija vrtića, te uključuju:
+**Prednosti softverskog rješenja:** <br>
+Projekt razvoja softvera za praćenje rada dječjeg vrtića nudi brojne prednosti koje će značajno poboljšati efikasnost, sigurnost i kvalitetu usluga unutar vrtića. Ove prednosti su ključne za modernizaciju i optimizaciju svakodnevnih operacija vrtića, te uključuju:
 - Povećana efikasnost operacija: <br>
 Implementacijom ovog softvera, procesi unutar vrtića postaju digitalizirani i automatizirani, što smanjuje potrebu za ručnim i papirološkim radom. To omogućuje osoblju da se više usredotoči na pedagoški rad i interakciju s djecom, umjesto na administrativne zadatke.
 
@@ -66,15 +66,15 @@ Softver je dizajniran s naglaskom na sigurnost podataka, štiteći tako osjetlji
 Sustav omogućuje jasnu i otvorenu komunikaciju između vrtića i roditelja. Automatizirane obavijesti i izvještaji o napretku i aktivnostima djece osiguravaju da su roditelji redovito informirani i uključeni u odgojno-obrazovni proces.
 
 - Prilagodljivost individualnim potrebama: <br>
-Razumijemo da svaki vrtić ima svoje jedinstvene potrebe i izazove. Stoga je naš softver dizajniran s mogućnošću prilagodbe funkcionalnosti i sučelja kako bi se najbolje odgovorilo na specifične zahtjeve i preferencije svakog vrtića.
+Razumijem da svaki vrtić ima svoje jedinstvene potrebe i izazove. Stoga je moj softver dizajniran s mogućnošću prilagodbe funkcionalnosti i sučelja kako bi se najbolje odgovorilo na specifične zahtjeve i preferencije svakog vrtića.
 
 - Podrška i održavanje: <br>
-Pružamo kontinuiranu tehničku podršku i održavanje softvera kako bi se osiguralo njegovo nesmetano funkcioniranje. Redoviti update-i i nadogradnje osiguravaju da se softver stalno razvija i prilagođava promjenjivim zahtjevima i tehnološkim trendovima.
+Pružam kontinuiranu tehničku podršku i održavanje softvera kako bi se osiguralo njegovo nesmetano funkcioniranje. Redoviti update-i i nadogradnje osiguravaju da se softver stalno razvija i prilagođava promjenjivim zahtjevima i tehnološkim trendovima.
 
 
 **Financijski aspekti**
 
-- Ukupni troškovi projekta: €[Ukupni Iznos]
+- Ukupni troškovi projekta: €5.000
 
 - Uvjeti plaćanja: Fleksibilni plan plaćanja prilagođen potrebama naručitelja.
 
@@ -82,7 +82,7 @@ Pružamo kontinuiranu tehničku podršku i održavanje softvera kako bi se osigu
 
 
 **Završna napomena**
-Naš tim je predan pružanju visokokvalitetnog softverskog rješenja koje će unaprijediti svakodnevno funkcioniranje Vašeg dječjeg vrtića. Izražavamo spremnost za daljnje razgovore i prilagodbe projekta sukladno Vašim specifičnim potrebama.
+Predan sam pružanju visokokvalitetnog softverskog rješenja koje će unaprijediti svakodnevno funkcioniranje Vašeg dječjeg vrtića. Izražavam spremnost za daljnje razgovore i prilagodbe projekta sukladno Vašim specifičnim potrebama.
 
 
 ***
