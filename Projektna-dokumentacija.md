@@ -96,6 +96,8 @@ mbanovic21@student.foi.hr
 
 # 4. Izvješća o provedbi
 
+Bit će implementirano kasnije.
+
 # 5. Specifikacija korisničkih/softverskih zahtjeva
 
 ## 5.1. Uvod
