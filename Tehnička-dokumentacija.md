@@ -179,7 +179,7 @@ Ovaj pristup omogućuje jasno odvajanje odgovornosti između slojeva, olakšava 
 <strong>Slika 2:</strong> ERA model
 </p>
 
-Sustav za praćenje rada dječjeg vrtića temelji se na pažljivo strukturiranom modelu entiteta i veza, pružajući sveobuhvatan okvir za učinkovito upravljanje svim relevantnim aspektima vrtićkog okruženja. Ključna komponenta sistema je _vrtićka godina_ (_PreschoolYear_), koja predstavlja osnovnu jedinicu vremena i organizacije. Ova godina je povezana s entitetima _Child_PreschoolYear_, _Group_PreschoolYear_ i _User_PreschoolYear_, pružajući strukturu koja omogućuje praćenje djece, grupa i korisnika u specifičnom vremenskom razdoblju.
+Sustav za praćenje rada dječjeg vrtića temelji se na pažljivo strukturiranom modelu entiteta i veza, pružajući sveobuhvatan okvir za učinkovito upravljanje svim relevantnim aspektima vrtićkog okruženja. Ključna komponenta sustava je _vrtićka godina_ (_PreschoolYear_), koja predstavlja osnovnu jedinicu vremena i organizacije. Ova godina je povezana s entitetima _Child_PreschoolYear_, _Group_PreschoolYear_ i _User_PreschoolYear_, pružajući strukturu koja omogućuje praćenje djece, grupa i korisnika u specifičnom vremenskom razdoblju.
 
 Entitet _Child_PreschoolYear_ djeluje kao spona između svakog _djeteta_ (_Child_) i određene vrtićke godine, omogućujući precizno praćenje prisustva djece tijekom različitih godina vrtića. S druge strane, _Group_PreschoolYear_ omogućuje organizaciju djece u skupine, čime se olakšava bolje upravljanje odnosima unutar vrtića. _User_PreschoolYear_ povezuje _korisnike_ (_User_) s vrtićkim godinama, dodjeljujući im specifične uloge u skladu s njihovim odgovornostima i zadacima unutar sustava.
 
